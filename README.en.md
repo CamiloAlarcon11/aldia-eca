@@ -62,7 +62,7 @@ Decisions and the alternatives considered are in [docs/decisiones](docs/decision
 Requirements: a recent Android Studio (tested with Rabbit 3 | 2026.2.3). It ships with its own JDK.
 
 ```bash
-git clone https://github.com/TU-USUARIO/aldia-eca.git
+git clone https://github.com/CamiloAlarcon11/aldia-eca.git
 ```
 
 1. Open the `aldia-eca` folder in Android Studio and wait for Gradle to sync.
@@ -87,4 +87,4 @@ Pending: they will be added once the screens are implemented.
 
 ## Author
 
-[YOUR FULL NAME]
+Edgar Camilo Alarcon Ayala

@@ -1,6 +1,6 @@
 # AlDía ECA
 
-*[English version](README.en.md)*
+_[English version](README.en.md)_
 
 Aplicación Android de recordatorios y pagos recurrentes. Funciona sin cuenta y sin conexión: los datos se guardan en el teléfono.
 
@@ -10,11 +10,11 @@ Aplicación Android de recordatorios y pagos recurrentes. Funciona sin cuenta y 
 
 Registrar una responsabilidad en segundos y recibir el aviso a tiempo. La app adapta sus palabras al tipo de recordatorio:
 
-| Tipo | Ejemplos | Botones del aviso |
-| --- | --- | --- |
-| Recibo | Claro, energía, agua, arriendo | Ya pagué / Aún no |
-| Actividad | Regar plantas, sacar la basura | Hecho / Más tarde |
-| Fecha importante | Cumpleaños, cita médica | Entendido / Recordar luego |
+| Tipo             | Ejemplos                       | Botones del aviso          |
+| ---------------- | ------------------------------ | -------------------------- |
+| Recibo           | Claro, energía, agua, arriendo | Ya pagué / Aún no          |
+| Actividad        | Regar plantas, sacar la basura | Hecho / Más tarde          |
+| Fecha importante | Cumpleaños, cita médica        | Entendido / Recordar luego |
 
 ## Objetivos
 
@@ -48,12 +48,12 @@ El detalle está en [docs/requisitos.md](docs/requisitos.md).
 
 Capas con MVVM y flujo de datos en una sola dirección. El dominio no conoce Android.
 
-| Módulo | Contenido | Depende de |
-| --- | --- | --- |
-| `:app` | Pantallas, ViewModels, navegación | Los tres módulos `core` |
-| `:core:domain` | Modelos, recurrencias, casos de uso | Nada de Android |
-| `:core:data` | Base de datos y repositorios | `:core:domain` |
-| `:core:notifications` | Alarmas y notificaciones | `:core:domain` |
+| Módulo                | Contenido                           | Depende de              |
+| --------------------- | ----------------------------------- | ----------------------- |
+| `:app`                | Pantallas, ViewModels, navegación   | Los tres módulos `core` |
+| `:core:domain`        | Modelos, recurrencias, casos de uso | Nada de Android         |
+| `:core:data`          | Base de datos y repositorios        | `:core:domain`          |
+| `:core:notifications` | Alarmas y notificaciones            | `:core:domain`          |
 
 Las decisiones y sus alternativas están en [docs/decisiones](docs/decisiones).
 
@@ -62,7 +62,7 @@ Las decisiones y sus alternativas están en [docs/decisiones](docs/decisiones).
 Requisitos: Android Studio reciente (probado con Rabbit 3 | 2026.2.3). Trae su propio JDK.
 
 ```bash
-git clone https://github.com/TU-USUARIO/aldia-eca.git
+git clone https://github.com/CamiloAlarcon11/aldia-eca.git
 ```
 
 1. Abre la carpeta `aldia-eca` en Android Studio y espera a que Gradle sincronice.
@@ -111,4 +111,4 @@ Pendientes: se agregarán cuando las pantallas estén implementadas.
 
 ## Autor
 
-[TU NOMBRE COMPLETO]
+Edgar Camilo Alarcon Ayala

@@ -1,0 +1,30 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+Add-Content .gitignore @"
+
+# AlDia ECA
+**/build/
+.kotlin/
+*.aab
+*.jks
+*.keystore
+keystore.properties
+.env
+*.log
+google-services.json
+"@
+.idea/
